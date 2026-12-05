@@ -1,0 +1,43 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+jobs:
+  build-and-release:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build
+        run: npm run build
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/obsidian-css-v*.css
+            dist/obsidian-css-v*.min.css
+          generate_release_notes: true
+          body: |
+            # obsidian-css ${{ github.ref_name }}
+
+            *A faithful recreation of the Obsidian default theme for md2html.*
+
+            ### Assets
+            - `obsidian-css-v${{ github.ref_name }}.css` — unminified, for debugging
+            - `obsidian-css-v${{ github.ref_name }}.min.css` — minified, for production
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
