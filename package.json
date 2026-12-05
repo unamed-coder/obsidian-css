@@ -2,7 +2,7 @@
   "type": "module",
   "name": "obsidian-css",
   "version": "1.0.0",
-  "description": "A reproduction of Obsidian document styles.",
+  "description": "A faithful recreation of the Obsidian default theme CSS style sheet.",
   "license": "MIT",
   "author": "unamed-coder",
   "repository": {
@@ -13,8 +13,8 @@
   "style": "dist/obsidian-css.css",
   "files": ["dist", "src"],
   "scripts": {
-    "build": "lightningcss --bundle src/index.css -o dist/obsidian.css --minify && node scripts/banner.js",
-    "dev": "lightningcss --bundle src/index.css -o dist/obsidian.css --watch",
+    "build": "lightningcss --bundle src/index.css -o dist/obsidian-css.css && lightningcss --bundle src/index.css -o dist/obsidian-css.min.css --minify && node scripts/banner.js",
+    "dev": "lightningcss --bundle src/index.css -o dist/obsidian-css.css --watch",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
