@@ -1,0 +1,23 @@
+{
+  "type": "module",
+  "name": "obsidian-css",
+  "version": "1.0.0",
+  "description": "A reproduction of Obsidian document styles.",
+  "license": "MIT",
+  "author": "unamed-coder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unamed-coder/obsidian-css.git"
+  },
+  "keywords": ["obsidian", "theme", "css"],
+  "style": "dist/obsidian-css.css",
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "lightningcss --bundle src/index.css -o dist/obsidian.css --minify && node scripts/banner.js",
+    "dev": "lightningcss --bundle src/index.css -o dist/obsidian.css --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "lightningcss-cli": "^1.29.0"
+  }
+}

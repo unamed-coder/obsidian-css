@@ -1,0 +1,97 @@
+:is(.md2html) {
+  --color-blue: var(--obsidian-color-blue);
+  --color-cyan: var(--obsidian-color-cyan);
+  --color-green: var(--obsidian-color-green);
+  --color-orange: var(--obsidian-color-orange);
+  --color-red: var(--obsidian-color-red);
+  --color-purple: var(--obsidian-color-purple);
+  --color-yellow: var(--obsidian-color-yellow);
+  --color-pink: var(--obsidian-color-pink);
+
+  --callout-important: var(--obsidian-color-cyan); /* obsidian default theme: important is cyan instead of red, copy the official mapping */
+  --callout-tip: var(--obsidian-color-cyan);
+  --callout-info: var(--obsidian-color-blue);
+  --callout-default: var(--obsidian-color-blue);
+  --callout-note: var(--obsidian-color-blue);
+
+  --callout-border-width: 0px; /* actual measurement: 0px and no outline */
+  --callout-border-opacity: .25; /* reserve official value */
+  --callout-blend-mode: var(--obsidian-callout-blend-mode);
+  --callout-radius: var(--obsidian-radius-s);
+  --callout-padding: var(--obsidian-callout-padding);
+  --callout-title-padding: 0;
+  --callout-title-size: inherit;
+  --callout-title-weight: var(--obsidian-font-semibold);
+  --callout-content-padding: 0;
+  --callout-content-background: transparent;
+}
+
+:is(.md2html) .callout,
+:is(.md2html) details.callout {
+  margin-block: var(--obsidian-p-spacing);
+  background-color: color-mix(in oklch, var(--callout-color) 10%, transparent);
+  border: var(--callout-border-width) solid
+    color-mix(in oklch, var(--callout-color) calc(var(--callout-border-opacity) * 100%), transparent);
+  text-align: start;
+}
+
+/* ---------------- Title line ---------------- */
+
+:is(.md2html) .callout-title {
+  display: flex;
+  gap: var(--obsidian-callout-title-gap);
+  align-items: flex-start;
+  padding: var(--obsidian-callout-title-padding);
+  font-size: var(--obsidian-callout-title-size);
+  font-weight: var(--obsidian-font-weight);
+  line-height: var(--obsidian-callout-title-line-height);
+  color: var(--callout-color); /* inherit to icons and title texts */
+}
+
+:is(.md2html) .callout-title-inner {
+  flex: 0 1 auto;
+  font-weight: var(--callout-title-weight);
+  font-size: inherit;
+  color: inherit;
+  overflow-wrap: break-word;
+}
+
+/* ---------------- Icon ---------------- */
+
+:is(.md2html) .callout-icon {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--obsidian-callout-icon-size);
+  color: inherit;
+  margin-inline-end: 0;
+}
+
+:is(.md2html) .callout-icon .svg-icon,
+:is(.md2html) .callout-icon svg {
+  width: var(--obsidian-callout-icon-size);
+  height: var(--obsidian-callout-icon-size);
+  color: inherit;
+  stroke: currentColor;
+  fill: none;
+}
+
+/* ---------------- Content area ---------------- */
+
+:is(.md2html) .callout-content {
+  display: block;
+  padding: var(--obsidian-callout-content-padding);
+  background-color: var(--obsidian-callout-content-background);
+}
+
+:is(.md2html) .callout-content > :first-child { margin-top: 0; }
+:is(.md2html) .callout-content > :last-child { margin-bottom: 0; }
+
+:is(.md2html) details.callout > summary.callout-title {
+  cursor: default;
+  list-style: none;
+}
+:is(.md2html) details.callout > summary.callout-title::-webkit-details-marker {
+  display: none;
+}

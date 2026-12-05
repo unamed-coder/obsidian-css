@@ -1,0 +1,573 @@
+:is(.md2html) {
+  box-sizing: border-box;
+  max-width: var(--obsidian-measure);
+  margin-inline: auto;
+  padding: var(--obsidian-file-margins);
+  font-family: var(--obsidian-font-text);
+  font-size: var(--obsidian-font-size);
+  font-weight: var(--obsidian-font-weight);
+  line-height: var(--obsidian-line-height);
+  color: var(--obsidian-text-normal);
+  background-color: transparent;
+  text-align: start;
+  tab-size: 4;
+  overflow-wrap: break-word;
+  -webkit-text-size-adjust: 100%;
+}
+
+:is(.md2html) > :first-child { margin-top: 0; }
+:is(.md2html) > :last-child { margin-bottom: 0; }
+
+/* ---------------- H1-H6 ---------------- */
+:is(.md2html) h1,
+:is(.md2html) h2,
+:is(.md2html) h3,
+:is(.md2html) h4,
+:is(.md2html) h5,
+:is(.md2html) h6 {
+  margin-block: var(--obsidian-heading-margin);
+  color: var(--obsidian-h-color);
+  font-family: inherit;
+  font-weight: var(--obsidian-h1-weight);
+  line-height: var(--obsidian-line-height-tight);
+  text-align: start;
+  position: relative;
+}
+
+:is(.md2html) h1 {
+  font-size: var(--obsidian-h1-size);
+  font-weight: var(--obsidian-h1-weight);
+  line-height: var(--obsidian-h1-line-height);
+  letter-spacing: var(--obsidian-h1-letter-spacing);
+}
+:is(.md2html) h2 {
+  font-size: var(--obsidian-h2-size);
+  font-weight: var(--obsidian-h2-weight);
+  line-height: var(--obsidian-h2-line-height);
+  letter-spacing: var(--obsidian-h2-letter-spacing);
+}
+:is(.md2html) h3 {
+  font-size: var(--obsidian-h3-size);
+  font-weight: var(--obsidian-h3-weight);
+  line-height: var(--obsidian-h3-line-height);
+  letter-spacing: var(--obsidian-h3-letter-spacing);
+}
+:is(.md2html) h4 {
+  font-size: var(--obsidian-h4-size);
+  font-weight: var(--obsidian-h4-weight);
+  line-height: var(--obsidian-h4-line-height);
+  letter-spacing: var(--obsidian-h4-letter-spacing);
+}
+:is(.md2html) h5 {
+  font-size: var(--obsidian-h5-size);
+  font-weight: var(--obsidian-h5-weight);
+  line-height: var(--obsidian-h5-line-height);
+  letter-spacing: var(--obsidian-h5-letter-spacing);
+}
+:is(.md2html) h6 {
+  font-size: var(--obsidian-h6-size);
+  font-weight: var(--obsidian-h6-weight);
+  line-height: var(--obsidian-h6-line-height);
+  letter-spacing: var(--obsidian-h6-letter-spacing);
+}
+
+:is(.md2html) p + h1,
+:is(.md2html) ul + h1,
+:is(.md2html) ol + h1,
+:is(.md2html) pre + h1,
+:is(.md2html) table + h1,
+:is(.md2html) blockquote + h1,
+:is(.md2html) hr + h1,
+:is(.md2html) p + h2,
+:is(.md2html) ul + h2,
+:is(.md2html) ol + h2,
+:is(.md2html) pre + h2,
+:is(.md2html) table + h2,
+:is(.md2html) blockquote + h2,
+:is(.md2html) hr + h2,
+:is(.md2html) p + h3,
+:is(.md2html) ul + h3,
+:is(.md2html) ol + h3,
+:is(.md2html) pre + h3,
+:is(.md2html) table + h3,
+:is(.md2html) blockquote + h3,
+:is(.md2html) hr + h3,
+:is(.md2html) p + h4,
+:is(.md2html) ul + h4,
+:is(.md2html) ol + h4,
+:is(.md2html) pre + h4,
+:is(.md2html) table + h4,
+:is(.md2html) blockquote + h4,
+:is(.md2html) hr + h4,
+:is(.md2html) p + h5,
+:is(.md2html) ul + h5,
+:is(.md2html) ol + h5,
+:is(.md2html) pre + h5,
+:is(.md2html) table + h5,
+:is(.md2html) blockquote + h5,
+:is(.md2html) hr + h5,
+:is(.md2html) p + h6,
+:is(.md2html) ul + h6,
+:is(.md2html) ol + h6,
+:is(.md2html) pre + h6,
+:is(.md2html) table + h6,
+:is(.md2html) blockquote + h6,
+:is(.md2html) hr + h6 {
+  margin-top: var(--obsidian-heading-spacing);
+}
+
+/* ---------------- Paragraph & inline mark ---------------- */
+:is(.md2html) p {
+  margin-block: var(--obsidian-p-spacing);
+  text-align: start;
+}
+
+:is(.md2html) strong,
+:is(.md2html) b {
+  font-weight: calc(var(--obsidian-font-weight) + var(--obsidian-bold-modifier));
+}
+
+:is(.md2html) em,
+:is(.md2html) i {
+  font-style: italic;
+}
+
+:is(.md2html) del,
+:is(.md2html) s {
+  text-decoration-line: line-through;
+}
+
+:is(.md2html) mark {
+  background-color: var(--obsidian-text-selection);
+  color: inherit;
+  border-radius: var(--obsidian-radius-s);
+  padding-inline: .15em;
+}
+
+:is(.md2html) small {
+  font-size: var(--obsidian-footnote-size);
+}
+
+:is(.md2html) sub,
+:is(.md2html) sup {
+  font-size: var(--obsidian-footnote-size);
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+:is(.md2html) sup { top: -.5em; }
+:is(.md2html) sub { bottom: -.25em; }
+
+:is(.md2html) br {
+  line-height: inherit;
+}
+
+/* ---------------- Link ---------------- */
+:is(.md2html) a {
+  color: var(--obsidian-link-color);
+  text-decoration-line: var(--obsidian-link-decoration);
+  text-decoration-color: currentColor;
+  text-underline-offset: auto;
+  cursor: pointer;
+}
+
+:is(.md2html) a:hover {
+  color: var(--obsidian-link-color-hover, var(--obsidian-text-accent-hover));
+  text-decoration-line: var(--obsidian-link-decoration-hover);
+}
+
+/* external link: obsidian adds an arrow icon which depends on padding-right to leave a space, here only leave a padding */
+:is(.md2html) a.external-link,
+:is(.md2html) a[href^="http"]:not([href*="javascript:"]) {
+  color: var(--obsidian-link-external-color, var(--obsidian-link-color));
+  padding-inline-end: .9em;
+  background-position: right .55em center;
+  background-repeat: no-repeat;
+  background-size: .75em;
+}
+
+/* unresolved internal link ([[wiki-link]] target does not exist): reduce transparency */
+:is(.md2html) a.is-unresolved,
+:is(.md2html) a.internal-link.is-unresolved {
+  color: var(--obsidian-link-unresolved-color);
+  opacity: var(--obsidian-link-unresolved-opacity);
+}
+
+/* tag */
+:is(.md2html) a.tag,
+:is(.md2html) .tag {
+  font-size: var(--obsidian-tag-size);
+  border-radius: var(--obsidian-tag-radius);
+  padding-inline: .65em;
+  background-color: color-mix(in oklch, var(--obsidian-interactive-accent) 20%, transparent);
+  text-decoration-line: none;
+}
+
+/* ---------------- Image ---------------- */
+:is(.md2html) img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--obsidian-image-radius);
+  vertical-align: baseline;
+}
+
+:is(.md2html) p:has(> img:only-child) {
+  text-align: center;
+}
+
+/* unresolved/unloaded image: obsidian display it as a placeholder */
+:is(.md2html) img.is-unresolved {
+  min-width: 44px;
+  min-height: 24px;
+  color: var(--obsidian-text-muted);
+  cursor: default;
+}
+
+/* ---------------- Reference block ----------------= */
+:is(.md2html) blockquote {
+  margin-block: var(--obsidian-p-spacing);
+  padding-inline-start: var(--obsidian-blockquote-padding);
+  border-inline-start: var(--obsidian-blockquote-border-width) solid
+    var(--obsidian-blockquote-border-color);
+  background-color: var(--obsidian-blockquote-background);
+  color: inherit;
+  text-align: start;
+}
+
+:is(.md2html) blockquote > :first-child { margin-top: 0; }
+:is(.md2html) blockquote > :last-child { margin-bottom: 0; }
+
+/* ---------------- Unordered list ---------------- */
+:is(.md2html) ul,
+:is(.md2html) ol {
+  margin-block: var(--obsidian-p-spacing);
+  padding-inline-start: 0;
+  text-align: start;
+}
+
+:is(.md2html) ul { list-style-type: disc; }
+:is(.md2html) ol { list-style-type: decimal; }
+
+:is(.md2html) li {
+  margin-inline-start: var(--obsidian-list-indent-first);
+  padding-block: var(--obsidian-list-spacing);
+  position: relative;
+  text-align: start;
+}
+
+:is(.md2html) ul ul > li,
+:is(.md2html) ol ol > li,
+:is(.md2html) ul ol > li,
+:is(.md2html) ol ul > li {
+  margin-inline-start: var(--obsidian-list-indent);
+}
+
+:is(.md2html) li > ul,
+:is(.md2html) li > ol {
+  margin-block: 0;
+}
+
+:is(.md2html) ul > li::marker,
+:is(.md2html) ol > li::marker {
+  color: var(--obsidian-list-marker-color);
+  font-size: var(--obsidian-font-size);
+}
+
+:is(.md2html) ol > li::marker {
+  color: var(--obsidian-list-marker-color);
+  font-size: var(--obsidian-font-size);
+}
+
+:is(.md2html) li > p:first-of-type { margin-block-start: 0; }
+:is(.md2html) li > p:last-of-type { margin-block-end: 0; }
+
+:is(.md2html) li.is-collapsed::marker {
+  color: var(--obsidian-list-marker-color-collapsed);
+}
+
+/* ---------------- Task list ---------------- */
+:is(.md2html) li.task-list-item,
+:is(.md2html) ul.contains-task-list > li.task-list-item {
+  list-style: none;
+}
+
+:is(.md2html) li.task-list-item::marker {
+  content: "";
+}
+
+:is(.md2html) input.task-list-item-checkbox,
+:is(.md2html) li.task-list-item > input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  width: var(--obsidian-checkbox-size);
+  height: var(--obsidian-checkbox-size);
+  margin-inline-start: calc(var(--obsidian-checkbox-size) * -1.5);
+  margin-inline-end: .6em;
+  padding: 0;
+  position: relative;
+  top: .2em;
+  vertical-align: baseline;
+  border: 1px solid var(--obsidian-list-marker-color);
+  border-radius: var(--obsidian-checkbox-radius);
+  background-color: transparent;
+  background-image: none;
+  cursor: default;
+  flex: none;
+  transition: background-color .1s ease-in-out, border-color .1s ease-in-out;
+}
+
+:is(.md2html) input.task-list-item-checkbox:checked,
+:is(.md2html) li.task-list-item.is-checked > input[type="checkbox"] {
+  background-color: var(--obsidian-checkbox-color);
+  border-color: var(--obsidian-checkbox-color);
+  background-image:
+    linear-gradient(115deg, transparent 46%, #fff 46%, #fff 54%, transparent 54%),
+    linear-gradient(205deg, transparent 42%, #fff 42%, #fff 50%, transparent 50%);
+  background-position: 58% 52%, 38% 62%;
+  background-size: 45% 45%, 30% 30%;
+  background-repeat: no-repeat;
+}
+
+:is(.md2html) li.task-list-item.is-checked,
+:is(.md2html) li.task-list-item[data-task="x"],
+:is(.md2html) li.task-list-item[data-task="X"] {
+  color: var(--obsidian-checklist-done-color);
+  text-decoration: var(--obsidian-checklist-done-decoration);
+}
+
+:is(.md2html) li.task-list-item.is-checked > input.task-list-item-checkbox,
+:is(.md2html) li.task-list-item[data-task="x"] > input.task-list-item-checkbox {
+  text-decoration: none;
+}
+
+/* ---------------- hr ---------------- */
+:is(.md2html) hr {
+  height: var(--obsidian-hr-thickness);
+  border: none;
+  border-block-start: var(--obsidian-hr-thickness) solid var(--obsidian-hr-color);
+  margin-block: calc(var(--obsidian-file-margins));
+  color: var(--obsidian-hr-color);
+}
+
+/* ---------------- Inline code & code block ---------------- */
+:is(.md2html) code {
+  font-family: var(--obsidian-font-monospace);
+  font-size: var(--obsidian-code-size);
+  color: var(--obsidian-code-normal);
+  background-color: var(--obsidian-code-background);
+  border: var(--obsidian-code-border-width) solid var(--obsidian-code-border-color);
+  border-radius: var(--obsidian-code-radius);
+  padding-block: var(--obsidian-code-padding-block);
+  padding-inline: var(--obsidian-code-padding-inline);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+:is(.md2html) pre {
+  position: relative;
+  margin-block: var(--obsidian-p-spacing);
+  min-height: 38px;
+  padding: var(--obsidian-size-4-3) var(--obsidian-size-4-4);
+  background-color: var(--obsidian-code-background);
+  border: var(--obsidian-code-border-width) solid var(--obsidian-code-border-color);
+  border-radius: var(--obsidian-code-radius);
+  white-space: var(--obsidian-code-white-space);
+  overflow-x: auto;
+  tab-size: 4;
+  text-align: start;
+}
+
+:is(.md2html) pre code {
+  display: block;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  border-radius: 0;
+  font-size: var(--obsidian-code-size);
+  line-height: var(--obsidian-line-height);
+  white-space: inherit;
+  border-radius: 0;
+  color: var(--obsidian-code-normal);
+}
+
+:is(.md2html) li > pre {
+  margin: 0;
+}
+
+/* ---------------- Copy button ---------------- */
+:is(.md2html) pre .copy-code-button,
+:is(.md2html) .copy-code-button {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  display: block;
+  padding: 6px 8px;
+  font-family: var(--obsidian-font-ui);
+  font-size: 12px;
+  line-height: normal;
+  color: var(--obsidian-text-muted);
+  background-color: transparent;
+  border: none;
+  border-radius: 5px;
+  opacity: 0;
+  cursor: default;
+  transition: opacity .2s ease-in-out, width .3s ease-in-out,
+    background-color .2s ease-in-out;
+}
+
+:is(.md2html) pre:hover .copy-code-button,
+:is(.md2html) .copy-code-button:focus-visible {
+  opacity: 1;
+}
+
+:is(.md2html) .copy-code-button:hover {
+  background-color: var(--obsidian-bg-hover);
+}
+
+/* ---------------- Table ---------------- */
+:is(.md2html) table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  margin-block: var(--obsidian-p-spacing);
+  font-size: inherit;
+  line-height: var(--obsidian-table-line-height);
+  text-align: start;
+}
+
+:is(.md2html) th,
+:is(.md2html) td {
+  border: var(--obsidian-table-border);
+  padding: var(--obsidian-table-padding);
+  text-align: start;
+  vertical-align: var(--obsidian-table-cell-align);
+  white-space: var(--obsidian-table-white-space);
+  line-height: var(--obsidian-table-line-height);
+}
+
+:is(.md2html) th {
+  font-weight: var(--obsidian-table-header-weight);
+  color: var(--obsidian-table-header-color);
+  background-color: var(--obsidian-table-header-background);
+}
+
+:is(.md2html) tbody tr {
+  background-color: var(--obsidian-table-row-alt-background);
+}
+
+:is(.md2html) th[align="center"],
+:is(.md2html) td[align="center"] { text-align: center; }
+:is(.md2html) th[align="right"],
+:is(.md2html) td[align="right"] { text-align: end; }
+:is(.md2html) th[align="left"],
+:is(.md2html) td[align="left"] { text-align: start; }
+
+:is(.md2html) .table-wrapper {
+  overflow-x: auto;
+  margin-block: var(--obsidian-p-spacing);
+}
+
+/* ---------------- Formula ---------------- */
+:is(.md2html) mjx-container,
+:is(.md2html) .katex {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+:is(.md2html) mjx-container[display="true"],
+:is(.md2html) mjx-container[display="block"],
+:is(.md2html) .katex-display {
+  display: block;
+  text-align: center;
+  margin-block: .7em;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: .3em;
+  max-width: 100%;
+}
+
+:is(.md2html) span.math,
+:is(.md2html) div.math {
+  font-family: var(--obsidian-font-monospace);
+  font-size: var(--obsidian-code-size);
+}
+
+:is(.md2html) div.math {
+  margin-block: var(--obsidian-p-spacing);
+  text-align: center;
+}
+
+:is(.md2html) span.math:has(.katex),
+:is(.md2html) div.math:has(.katex) {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* ---------------- Mermaid code block ---------------- */
+:is(.md2html) pre.mermaid {
+  background-color: var(--obsidian-bg-primary-alt);
+  text-align: center;
+}
+
+:is(.md2html) pre.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+:is(.md2html) pre.mermaid:has(> svg) {
+  white-space: normal;
+  overflow-x: hidden;
+  font-family: inherit;
+}
+
+/* ---------------- Footnote ---------------- */
+:is(.md2html) .footnotes,
+:is(.md2html) section.footnotes {
+  margin-block: calc(var(--obsidian-p-spacing) * 2);
+  padding-block-start: var(--obsidian-p-spacing);
+  border-block-start: 1px solid var(--obsidian-border);
+  font-size: var(--obsidian-footnote-size);
+}
+
+:is(.md2html) .footnotes > ol {
+  padding-inline-start: 0;
+}
+
+:is(.md2html) sup > a,
+:is(.md2html) a.footnote-ref {
+  text-decoration-line: none;
+  font-size: var(--obsidian-footnote-size);
+}
+
+:is(.md2html) .footnote-backref {
+  text-decoration-line: none;
+  margin-inline-start: .25em;
+}
+
+/* ---------------- Secondary element ---------------- */
+:is(.md2html) dl {
+  margin-block: var(--obsidian-p-spacing);
+}
+
+:is(.md2html) dt {
+  font-weight: var(--obsidian-font-semibold);
+}
+
+:is(.md2html) dd {
+  margin-inline-start: var(--obsidian-list-indent-first);
+}
+
+:is(.md2html) kbd {
+  font-family: var(--obsidian-font-monospace);
+  font-size: var(--obsidian-code-size);
+  padding: .15em .4em;
+  border: 1px solid var(--obsidian-border);
+  border-bottom-width: 2px;
+  border-radius: var(--obsidian-code-radius);
+  background-color: var(--obsidian-bg-secondary);
+  color: var(--obsidian-text-muted);
+}
+
+:is(.md2html) ::selection {
+  background-color: var(--obsidian-text-selection);
+}

@@ -1,0 +1,305 @@
+:is(.md2html) {
+  /* ---------------- 1. Color: background ---------------- */
+  --obsidian-bg-primary: #ffffff;          /* --background-primary */
+  --obsidian-bg-primary-alt: #fafafa;      /* --background-primary-alt */
+  --obsidian-bg-secondary: #f6f6f6;        /* --background-secondary */
+  --obsidian-bg-secondary: #f6f6f6;        /* --background-secondary */
+  --obsidian-bg-secondary-alt: #fcfcfc;
+  --obsidian-bg-hover: #fafafa;            /* --interactive-hover */
+
+  /* ---------------- 2. Color: text ---------------- */
+  --obsidian-text-normal: #222222;         /* --text-normal */
+  --obsidian-text-muted: #5c5c5c;          /* --text-muted */
+  --obsidian-text-faint: #ababab;          /* --text-faint */
+  --obsidian-text-accent: hsl(137, 57%, 41%);        /* --text-accent */
+  --obsidian-text-accent-hover: hsl(calc(137 - 3), calc(57% * 1.02), calc(41% * 1.15));
+  --obsidian-text-on-accent: #ffffff;
+  --obsidian-text-selection: color-mix(in oklch, hsl(calc(137 - 1), calc(57% * 1.01), calc(41% * 1.075)) 20%, transparent);
+
+  /* ---------------- 3. Color: border & delimiter ---------------- */
+  --obsidian-border: #e4e4e4;              /* --background-modifier-border */
+  --obsidian-border-hover: #dadada;        /* --background-modifier-border-hover */
+  --obsidian-border-focus: #bdbdbd;        /* --background-modifier-border-focus */
+  --obsidian-hr-color: #e4e4e4;            /* --hr-color */
+  --obsidian-image-radius: 4px;            /* --image-radius */
+  --obsidian-link-color-hover: var(--obsidian-text-accent-hover);
+  --obsidian-link-external-color: var(--obsidian-link-color);
+
+  /* ---------------- 4. Color: Accent color ---------------- */
+  --obsidian-accent-h: 137;
+  --obsidian-accent-s: 57%;
+  --obsidian-accent-l: 41%;
+  --obsidian-accent: hsl(var(--obsidian-accent-h) var(--obsidian-accent-s) var(--obsidian-accent-l));
+
+  --obsidian-interactive-accent: hsl(
+    calc(var(--obsidian-accent-h) - 1)
+    calc(var(--obsidian-accent-s) * 1.01)
+    calc(var(--obsidian-accent-l) * 1.075)
+  );
+  --obsidian-interactive-accent-hover: hsl(
+    calc(var(--obsidian-accent-h) - 3)
+    calc(var(--obsidian-accent-s) * 1.02)
+    calc(var(--obsidian-accent-l) * 1.15)
+  );
+
+  /* ---------------- 5. Color: link ---------------- */
+  --obsidian-link-color: var(--obsidian-text-accent);
+  --obsidian-link-decoration: underline;
+  --obsidian-link-decoration-hover: underline;
+  --obsidian-link-unresolved-color: var(--obsidian-text-accent);
+  --obsidian-link-unresolved-opacity: .7;
+
+  /* ---------------- 6. Font family ---------------- */
+  /* body: Ink Free -> 华文中宋 -> System UI */
+  --obsidian-font-text: "Ink Free", 华文中宋;
+  /* monospace: Ubuntu Mono -> JetBrains Maple Mono -> System monospace */
+  --obsidian-font-monospace: "Ubuntu Mono", "JetBrains Maple Mono", monospace;
+  --obsidian-font-ui: "Noto Sans SC", ui-sans-serif, -apple-system, BlinkMacSystemFont,
+    system-ui, "Segoe UI", Roboto, "Inter Variable", Inter, sans-serif;
+
+  /* ---------------- 7. Font size & line height ---------------- */
+  --obsidian-font-size: 16px; /* --font-text-size */
+  --obsidian-font-weight: 400;
+  --obsidian-bold-modifier: 200;
+  --obsidian-font-semibold: 600;
+  --obsidian-line-height: 1.5;
+  --obsidian-line-height-tight: 1.3;
+
+  --obsidian-p-spacing: 1rem;
+  --obsidian-heading-spacing: calc(1rem * 2.5); /* --heading-spacing */
+  --obsidian-list-spacing: .075em;
+  --obsidian-file-margins: 32px; /* --file-margins */
+  --obsidian-measure: 40em; /* --file-line-width = min(40em, 100vw - 2em) -> 640px @16px */
+
+
+  /* ---------------- 7.1. Title: font size, font weight, line height, font spacing ---------------- */
+  --obsidian-h1-size: 1.618em; /* 25.888px */
+  --obsidian-h2-size: 1.462em; /* 23.392px */
+  --obsidian-h3-size: 1.318em; /* 21.088px */
+  --obsidian-h4-size: 1.188em; /* 19.008px */
+  --obsidian-h5-size: 1.076em; /* 17.216px */
+  --obsidian-h6-size: 1em; /* 16px */
+
+  --obsidian-h1-weight: 700;
+  --obsidian-h2-weight: 600;
+  --obsidian-h3-weight: 600;
+  --obsidian-h4-weight: 600;
+  --obsidian-h5-weight: 600;
+  --obsidian-h6-weight: 600;
+
+  --obsidian-h1-line-height: 1.2;
+  --obsidian-h2-line-height: 1.2;
+  --obsidian-h3-line-height: 1.3;
+  --obsidian-h4-line-height: 1.4;
+  --obsidian-h5-line-height: 1.5;
+  --obsidian-h6-line-height: 1.5;
+
+  --obsidian-h1-letter-spacing: -.015em; /* --hN-letter-spacing */
+  --obsidian-h2-letter-spacing: -.011em;
+  --obsidian-h3-letter-spacing: -.008em;
+  --obsidian-h4-letter-spacing: -.005em;
+  --obsidian-h5-letter-spacing: -.002em;
+  --obsidian-h6-letter-spacing: 0em;
+  --obsidian-h-color: var(--obsidian-text-normal);
+
+  
+  /* ---------------- 7.2. Derived token ---------------- */
+  --obsidian-heading-margin: var(--obsidian-p-spacing);
+
+  /* ---------------- 8. Inline code & code block ---------------- */
+  --obsidian-code-size: .875em; /* --code-size -> 14px */
+  --obsidian-code-normal: #222222; /* --code-normal */
+  --obsidian-code-background: #fafafa; /* --code-background */
+  --obsidian-code-radius: 4px; /* --code-radius */
+  --obsidian-code-border-width: 0px; /* --code-border-width */
+  --obsidian-code-border-color: #e4e4e4; /* --code-border-color */
+  --obsidian-code-white-space: pre-wrap;
+  --obsidian-code-padding-inline: .3em; 
+  --obsidian-code-padding-block: .15em; 
+
+  /* ---------------- 9. Code highlight ---------------- */
+  --obsidian-code-comment: #ababab; /* --code-comment */
+  --obsidian-code-keyword: #d53984; /* --code-keyword */
+  --obsidian-code-function: #e0ac00; /* --code-function */
+  --obsidian-code-punctuation: #5c5c5c; /* --code-punctuation */
+  --obsidian-code-string: #08b94e; /* --code-string */
+  --obsidian-code-number: #e0ac00; /* not proved, use function */
+  --obsidian-code-operator: #e93147; /* --code-operator */
+  --obsidian-code-property: #00bfbc; /* --code-property */
+  --obsidian-code-variable: #222222; /* not proved */
+  --obsidian-code-important: #ec7500; /* --code-important */
+  --obsidian-code-class: #e0ac00; /* not proved, use function */
+  --obsidian-code-type: #00bfbc; /* not proved, use property */
+  --obsidian-code-constant: #ec7500; /* not proved, use important */
+  --obsidian-code-char: #08b94e; /* not proved, use string */
+  --obsidian-code-selector: #08b94e; /* not proved, use string */
+  --obsidian-code-tag: #e93147; /* not proved, use operator */
+  --obsidian-code-attr-name: #e0ac00; /* not proved, use function */
+  --obsidian-code-attr-value: #08b94e; /* not proved, use string */
+  --obsidian-code-namespace: #d53984; /* not proved, use keyword */
+
+  /* ---------------- 10. List & task list ---------------- */
+  --obsidian-list-marker-color: #ababab; /* --list-marker-color */
+  --obsidian-list-marker-color-collapsed: var(--obsidian-text-accent);
+  --obsidian-list-bullet-size: .3em; /* --list-bullet-size -> 4.8px @16px */
+  --obsidian-list-bullet-radius: 50%; /* --list-bullet-radius */
+  --obsidian-list-indent: calc(.5625em * 4); /* --list-indent -> 2.25em */
+  --obsidian-list-indent-first: 3ch; 
+  --obsidian-checkbox-size: 16px; /* --checkbox-size */
+  --obsidian-checkbox-radius: 4px; /* --checkbox-radius */
+  --obsidian-checkbox-color: var(--obsidian-interactive-accent); /* --checkbox-color */
+  --obsidian-checklist-done-color: #5c5c5c; /* --checklist-done-color */
+  --obsidian-checklist-done-decoration: line-through; /* --checklist-done-decoration */
+
+  /* ---------------- 11. Reference block ---------------- */
+  --obsidian-blockquote-border-width: 2px; 
+  --obsidian-blockquote-border-color: var(--obsidian-interactive-accent);
+  --obsidian-blockquote-padding: 24px; 
+  --obsidian-blockquote-background: transparent; 
+
+  /* ---------------- 12. Table ---------------- */
+  --obsidian-table-border: 1px solid var(--obsidian-border); /* --table-border-width + color */
+  --obsidian-table-padding: 4px 8px;
+  --obsidian-table-header-background: transparent; /* --table-header-background */
+  --obsidian-table-header-weight: 600; /* --table-header-weight = 400+200 */
+  --obsidian-table-header-color: var(--obsidian-text-normal); /* --table-header-color */
+  --obsidian-table-row-alt-background: transparent; /* --table-row-alt-background */
+  --obsidian-table-line-height: 1.3; /* --table-line-height -> 20.8px */
+  --obsidian-table-white-space: break-spaces; /* --table-white-space */
+  --obsidian-table-cell-align: top; /* --table-cell-vertical-alignment */
+
+  /* ---------------- 13. Delimiter line ---------------- */
+  --obsidian-hr-thickness: 2px; /* --hr-thickness */
+  --obsidian-hr-color: var(--obsidian-border);
+
+  /* ---------------- 14. Tag, footnote, embedded ---------------- */
+  --obsidian-tag-size: .875em; /* --tag-size */
+  --obsidian-tag-radius: 2em; /* --tag-radius */
+  --obsidian-footnote-size: .875em; /* --footnote-size */
+  --obsidian-embed-max-height: 4000px; /* --embed-max-height */
+
+
+  /* ---------------- 15. Callout ---------------- */  --obsidian-callout-default: var(--obsidian-color-blue);
+  --obsidian-callout-note: var(--obsidian-color-blue);
+  --obsidian-callout-abstract: var(--obsidian-color-cyan);
+  --obsidian-callout-summary: var(--obsidian-color-cyan);
+  --obsidian-callout-tip: var(--obsidian-color-cyan);
+  --obsidian-callout-info: var(--obsidian-color-blue);
+  --obsidian-callout-todo: var(--obsidian-color-green);
+  --obsidian-callout-success: var(--obsidian-color-green);
+  --obsidian-callout-check: var(--obsidian-color-green);
+  --obsidian-callout-done: var(--obsidian-color-green);
+  --obsidian-callout-question: var(--obsidian-color-orange);
+  --obsidian-callout-help: var(--obsidian-color-orange);
+  --obsidian-callout-faq: var(--obsidian-color-orange);
+  --obsidian-callout-warning: var(--obsidian-color-orange);
+  --obsidian-callout-caution: var(--obsidian-color-orange);
+  --obsidian-callout-fail: var(--obsidian-color-red);
+  --obsidian-callout-error: var(--obsidian-color-red);
+  --obsidian-callout-danger: var(--obsidian-color-red);
+  --obsidian-callout-bug: var(--obsidian-color-red);
+  --obsidian-callout-example: var(--obsidian-color-purple);
+  --obsidian-callout-quote: #9e9e9e;
+
+  --obsidian-color-blue: #086ddd;
+  --obsidian-color-cyan: #00bfbc;
+  --obsidian-color-green: #08b94e;
+  --obsidian-color-orange: #ec7500;
+  --obsidian-color-red: #e93147;
+  --obsidian-color-purple: #7852ee;
+  --obsidian-color-yellow: #e0ac00;
+  --obsidian-color-pink: #d53984;
+
+  --obsidian-callout-border-width: 0px; /* --callout-border-width */
+  --obsidian-callout-border-opacity: .25; /* --callout-border-opacity*/
+  --obsidian-callout-radius: 4px; /* --callout-radius */
+  --obsidian-callout-blend-mode: darken; /* --callout-blend-mode / --highlight-mix-blend-mode */
+
+  --obsidian-callout-padding: 12px 12px 12px 24px;
+  --obsidian-callout-title-padding: 0;
+  --obsidian-callout-title-size: inherit;
+  --obsidian-callout-title-weight: calc(var(--obsidian-font-weight) + var(--obsidian-bold-modifier));
+  --obsidian-callout-title-color: inherit;
+  --obsidian-callout-content-padding: 0;
+  --obsidian-callout-content-background: transparent;
+  --obsidian-callout-icon-size: 16px;
+  --obsidian-callout-title-gap: 4px;
+  --obsidian-callout-title-line-height: 1.3;
+
+  /* ---------------- 16. Rounded radius ---------------- */
+  --obsidian-radius-s: 4px;
+  --obsidian-radius-m: 8px;
+  --obsidian-radius-l: 12px;
+  --obsidian-size-4-1: 4px;
+  --obsidian-size-4-2: 8px;
+  --obsidian-size-4-3: 12px;
+  --obsidian-size-4-4: 16px;
+  --obsidian-size-4-6: 24px;
+}
+
+
+  /* ---------------- Dark mode token ---------------- */
+@media (prefers-color-scheme: dark) {
+  :is(.md2html) {
+    --obsidian-bg-primary: #1e1e1e;
+    --obsidian-bg-primary-alt: #252525;
+    --obsidian-bg-secondary: #202020;
+    --obsidian-bg-secondary-alt: #262626;
+    --obsidian-bg-hover: #2a2a2a;
+
+    --obsidian-text-normal: #e6e6e6;
+    --obsidian-text-muted: #b9b9b9;
+    --obsidian-text-faint: #7a7a7a;
+    --obsidian-text-on-accent: #ffffff;
+    --obsidian-text-selection: color-mix(in oklch, #4ee6e3 25%, transparent);
+
+    --obsidian-border: #333333;
+    --obsidian-border-hover: #3d3d3d;
+    --obsidian-border-focus: #4d4d4d;
+    --obsidian-hr-color: #333333;
+
+    --obsidian-accent-h: 174;
+    --obsidian-accent-s: 70%;
+    --obsidian-accent-l: 45%;
+    --obsidian-text-accent: hsl(174, 70%, 55%);
+    --obsidian-text-accent-hover: hsl(174, 70%, 62%);
+    --obsidian-interactive-accent: hsl(174, 70%, 45%);
+    --obsidian-interactive-accent-hover: hsl(174, 70%, 55%);
+    --obsidian-link-color: hsl(174, 70%, 55%);
+    --obsidian-list-marker-color: #7a7a7a;
+
+    --obsidian-code-normal: #e6e6e6;
+    --obsidian-code-background: #252525;
+    --obsidian-code-border-color: #333333;
+    --obsidian-code-comment: #7a7a7a;
+    --obsidian-code-keyword: #f28fb8;
+    --obsidian-code-function: #f0c04a;
+    --obsidian-code-punctuation: #b9b9b9;
+    --obsidian-code-string: #5fd68b;
+    --obsidian-code-number: #f0c04a;
+    --obsidian-code-operator: #ff7a85;
+    --obsidian-code-property: #4ee6e3;
+    --obsidian-code-variable: #e6e6e6;
+    --obsidian-code-important: #ffb84d;
+    --obsidian-code-class: #f0c04a;
+    --obsidian-code-type: #4ee6e3;
+    --obsidian-code-constant: #ffb84d;
+    --obsidian-code-char: #5fd68b;
+    --obsidian-code-tag: #ff7a85;
+
+    --obsidian-table-header-color: #e6e6e6;
+
+    --obsidian-color-blue: #82b1ff;
+    --obsidian-color-cyan: #4ee6e3;
+    --obsidian-color-green: #5fd68b;
+    --obsidian-color-orange: #ffb84d;
+    --obsidian-color-red: #ff7a85;
+    --obsidian-color-purple: #ab8dff;
+    --obsidian-color-yellow: #f0c04a;
+    --obsidian-color-pink: #f28fb8;
+    --obsidian-callout-quote: #9e9e9e;
+    --obsidian-callout-blend-mode: lighten;
+
+    --obsidian-blockquote-border-color: var(--obsidian-interactive-accent);
+  }
+}

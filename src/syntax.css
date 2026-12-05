@@ -1,0 +1,107 @@
+:is(.md2html) code .token.comment,
+:is(.md2html) code .token.prolog,
+:is(.md2html) code .token.doctype,
+:is(.md2html) code .token.cdata {
+  color: var(--obsidian-code-comment);
+}
+
+:is(.md2html) code .token.keyword,
+:is(.md2html) code .token.control,
+:is(.md2html) code .token.directive,
+:is(.md2html) code .token.unit,
+:is(.md2html) code .token.statement,
+:is(.md2html) code .token.regex,
+:is(.md2html) code .token.atrule {
+  color: var(--obsidian-code-keyword);
+}
+
+:is(.md2html) code .token.function,
+:is(.md2html) code .token.method {
+  color: var(--obsidian-code-function);
+}
+
+:is(.md2html) code .token.punctuation,
+:is(.md2html) code .token.delimiter {
+  color: var(--obsidian-code-punctuation);
+}
+
+:is(.md2html) code .token.string,
+:is(.md2html) code .token.url,
+:is(.md2html) code .token.attr-value,
+:is(.md2html) code .token.char,
+:is(.md2html) code .token.selector,
+:is(.md2html) code .token.regex-source {
+  color: var(--obsidian-code-string);
+}
+
+:is(.md2html) code .token.number,
+:is(.md2html) code .token.boolean,
+:is(.md2html) code .token.symbol {
+  color: var(--obsidian-code-number);
+}
+
+:is(.md2html) code .token.operator {
+  color: var(--obsidian-code-operator);
+}
+
+:is(.md2html) code .token.property,
+:is(.md2html) code .token.type,
+:is(.md2html) code .token.namespace {
+  color: var(--obsidian-code-property);
+}
+
+:is(.md2html) code .token.variable,
+:is(.md2html) code .token.parameter,
+:is(.md2html) code .token.constant {
+  color: var(--obsidian-code-variable);
+}
+
+:is(.md2html) code .token.class-name,
+:is(.md2html) code .token.builtin {
+  color: var(--obsidian-code-class);
+}
+
+:is(.md2html) code .token.tag,
+:is(.md2html) code .token.selector,
+:is(.md2html) code .token.attr-name {
+  color: var(--obsidian-code-tag);
+}
+
+:is(.md2html) code .token.important,
+:is(.md2html) code .token.bold {
+  color: var(--obsidian-code-important);
+}
+
+:is(.md2html) code .token.entity,
+:is(.md2html) code .token.placeholder {
+  color: var(--obsidian-code-important);
+  font-style: italic;
+}
+
+:is(.md2html) code .line-highlight {
+  background-color: color-mix(in oklch, var(--obsidian-interactive-accent) 10%, transparent);
+}
+
+:is(.md2html) code .line-numbers-rows > span::before {
+  color: var(--obsidian-text-faint);
+}
+
+/* ---------------- Dark mode ---------------- */
+@media (prefers-color-scheme: dark) {
+  :is(.md2html) code .token.comment,
+  :is(.md2html) code .token.prolog,
+  :is(.md2html) code .token.doctype,
+  :is(.md2html) code .token.cdata {
+    color: var(--obsidian-code-comment);
+  }
+
+  :is(.md2html) code .token.punctuation,
+  :is(.md2html) code .token.delimiter {
+    color: var(--obsidian-code-punctuation);
+  }
+
+  :is(.md2html) code .token.variable,
+  :is(.md2html) code .token.parameter {
+    color: var(--obsidian-code-variable);
+  }
+}
