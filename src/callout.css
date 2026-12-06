@@ -8,14 +8,17 @@
   --color-yellow: var(--obsidian-color-yellow);
   --color-pink: var(--obsidian-color-pink);
 
-  --callout-important: var(--obsidian-color-cyan); /* obsidian default theme: important is cyan instead of red, copy the official mapping */
+  --callout-important: var(--obsidian-color-cyan);
+  /* obsidian default theme: important is cyan instead of red, copy the official mapping */
   --callout-tip: var(--obsidian-color-cyan);
   --callout-info: var(--obsidian-color-blue);
   --callout-default: var(--obsidian-color-blue);
   --callout-note: var(--obsidian-color-blue);
 
-  --callout-border-width: 0px; /* actual measurement: 0px and no outline */
-  --callout-border-opacity: .25; /* reserve official value */
+  --callout-border-width: 0px;
+  /* actual measurement: 0px and no outline */
+  --callout-border-opacity: .25;
+  /* reserve official value */
   --callout-blend-mode: var(--obsidian-callout-blend-mode);
   --callout-radius: var(--obsidian-radius-s);
   --callout-padding: var(--obsidian-callout-padding);
@@ -30,8 +33,7 @@
 :is(.md2html) details.callout {
   margin-block: var(--obsidian-p-spacing);
   background-color: color-mix(in oklch, var(--callout-color) 10%, transparent);
-  border: var(--callout-border-width) solid
-    color-mix(in oklch, var(--callout-color) calc(var(--callout-border-opacity) * 100%), transparent);
+  border: var(--callout-border-width) solid color-mix(in oklch, var(--callout-color) calc(var(--callout-border-opacity) * 100%), transparent);
   text-align: start;
 }
 
@@ -45,7 +47,8 @@
   font-size: var(--obsidian-callout-title-size);
   font-weight: var(--obsidian-font-weight);
   line-height: var(--obsidian-callout-title-line-height);
-  color: var(--callout-color); /* inherit to icons and title texts */
+  color: var(--callout-color);
+  /* inherit to icons and title texts */
 }
 
 :is(.md2html) .callout-title-inner {
@@ -85,13 +88,19 @@
   background-color: var(--obsidian-callout-content-background);
 }
 
-:is(.md2html) .callout-content > :first-child { margin-top: 0; }
-:is(.md2html) .callout-content > :last-child { margin-bottom: 0; }
+:is(.md2html) .callout-content> :first-child {
+  margin-top: 0;
+}
 
-:is(.md2html) details.callout > summary.callout-title {
+:is(.md2html) .callout-content> :last-child {
+  margin-bottom: 0;
+}
+
+:is(.md2html) details.callout>summary.callout-title {
   cursor: default;
   list-style: none;
 }
-:is(.md2html) details.callout > summary.callout-title::-webkit-details-marker {
+
+:is(.md2html) details.callout>summary.callout-title::-webkit-details-marker {
   display: none;
 }

@@ -82,12 +82,13 @@
   background-color: color-mix(in oklch, var(--obsidian-interactive-accent) 10%, transparent);
 }
 
-:is(.md2html) code .line-numbers-rows > span::before {
+:is(.md2html) code .line-numbers-rows>span::before {
   color: var(--obsidian-text-faint);
 }
 
 /* ---------------- Dark mode ---------------- */
 @media (prefers-color-scheme: dark) {
+
   :is(.md2html) code .token.comment,
   :is(.md2html) code .token.prolog,
   :is(.md2html) code .token.doctype,
