@@ -34,10 +34,10 @@ jobs:
           body: |
             # obsidian-css ${{ github.ref_name }}
 
-            *A faithful recreation of the Obsidian default theme for md2html.*
+            *A faithful recreation of the Obsidian default theme.*
 
             ### Assets
-            - `obsidian-css-v${{ github.ref_name }}.css` — unminified, for debugging
-            - `obsidian-css-v${{ github.ref_name }}.min.css` — minified, for production
+            - `obsidian-css-${{ github.ref_name }}.css` — unminified, for debugging
+            - `obsidian-css-${{ github.ref_name }}.min.css` — minified, for production
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
