@@ -242,6 +242,7 @@
 /* ---------------- Reference block ----------------= */
 :is(.md2html) blockquote {
   margin-block: var(--obsidian-p-spacing);
+  margin-inline-start: 0; /* counteract the default margin (approx. 40px) */
   padding-inline-start: var(--obsidian-blockquote-padding);
   border-inline-start: var(--obsidian-blockquote-border-width) solid var(--obsidian-blockquote-border-color);
   background-color: var(--obsidian-blockquote-background);
