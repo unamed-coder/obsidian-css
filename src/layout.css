@@ -8,7 +8,7 @@
   font-weight: var(--obsidian-font-weight);
   line-height: var(--obsidian-line-height);
   color: var(--obsidian-text-normal);
-  background-color: transparent;
+  background-color: var(--obsidian-bg-primary);
   text-align: start;
   tab-size: 4;
   overflow-wrap: break-word;
